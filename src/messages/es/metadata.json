@@ -1,0 +1,110 @@
+{
+  "site": {
+    "title": "Netmee",
+    "description": "Plataforma de Netmee para soporte, agenda, pruebas de velocidad y disponibilidad del servicio."
+  },
+  "pages": {
+    "home": {
+      "title": "Panel",
+      "description": "Revisa banners, estado de la red, actividad de soporte y eventos proximos desde el panel principal."
+    },
+    "about": {
+      "title": "Acerca de",
+      "description": "Conoce a Netmee, sus zonas de cobertura, su mision, vision y los valores que respaldan el servicio."
+    },
+    "auth": {
+      "login": {
+        "title": "Iniciar Sesion",
+        "description": "Accede a tu cuenta de Netmee para gestionar soporte, configuraciones y herramientas internas."
+      },
+      "signup": {
+        "title": "Crear Cuenta",
+        "description": "Crea tu cuenta de Netmee para acceder a soporte, agenda y configuraciones personalizadas."
+      },
+      "forgot_password": {
+        "title": "Olvide mi Contrasena",
+        "description": "Solicita un enlace para restablecer tu contrasena y recuperar el acceso a tu cuenta."
+      },
+      "reset_password": {
+        "title": "Restablecer Contrasena",
+        "description": "Define una nueva contrasena para recuperar el acceso a tu cuenta de forma segura."
+      },
+      "two_factor": {
+        "title": "Autenticacion de Dos Factores",
+        "description": "Introduce tu codigo de verificacion para completar el inicio de sesion y proteger tu cuenta."
+      }
+    },
+    "support": {
+      "title": "Soporte",
+      "description": "Abre, revisa y responde conversaciones de soporte desde un espacio de trabajo compartido.",
+      "conversation": {
+        "title": "Conversacion de Soporte",
+        "description": "Revisa una conversacion de soporte, consulta su historial y responde en tiempo real."
+      }
+    },
+    "speed_test": {
+      "title": "Prueba de Velocidad",
+      "description": "Mide descarga, subida, ping y calidad de conexion con una prueba en tiempo real."
+    },
+    "scheduling": {
+      "title": "Agenda",
+      "description": "Gestiona eventos del calendario, asigna usuarios y confirma asistencias desde un solo lugar."
+    },
+    "service_availability": {
+      "title": "Disponibilidad del Servicio",
+      "description": "Revisa el estado actual del servicio por zonas y entradas registradas.",
+      "zone": {
+        "title": "Zonas de Disponibilidad",
+        "description": "Gestiona las zonas usadas para organizar las entradas de disponibilidad del servicio."
+      },
+      "entry": {
+        "title": "Entradas de Disponibilidad",
+        "description": "Gestiona las entradas de disponibilidad y manten actualizado el estado publicado del servicio."
+      }
+    },
+    "settings": {
+      "title": "Configuracion",
+      "description": "Elige el area de configuracion que quieres gestionar, desde preferencias del perfil hasta seguridad de la cuenta.",
+      "general": {
+        "title": "Configuracion General",
+        "description": "Gestiona tu perfil, preferencias y notificaciones desde un solo lugar."
+      },
+      "security": {
+        "title": "Configuracion de Seguridad",
+        "description": "Revisa la proteccion de la cuenta, las sesiones activas, las opciones de contrasena y la verificacion.",
+        "password": {
+          "title": "Configuracion de Contrasena",
+          "description": "Crea o actualiza tu contrasena y refuerza el acceso a tu cuenta."
+        },
+        "two_factor": {
+          "title": "Configuracion de Dos Factores",
+          "description": "Configura, revisa y gestiona la autenticacion de dos factores de tu cuenta.",
+          "disable": {
+            "title": "Desactivar Autenticacion de Dos Factores",
+            "description": "Confirma los pasos necesarios para desactivar la autenticacion de dos factores en tu cuenta."
+          },
+          "recovery_codes": {
+            "title": "Codigos de Recuperacion",
+            "description": "Consulta tus codigos de recuperacion y manten disponible el acceso de respaldo a tu cuenta."
+          },
+          "refresh_codes": {
+            "title": "Actualizar Codigos de Recuperacion",
+            "description": "Genera un nuevo conjunto de codigos de recuperacion y reemplaza los codigos anteriores."
+          }
+        }
+      },
+      "banner": {
+        "title": "Configuracion de Banners",
+        "description": "Gestiona los banners del inicio, su contenido, estado de publicacion y orden de visualizacion.",
+        "new": {
+          "title": "Crear Banner",
+          "description": "Crea un nuevo banner para el inicio con contenido localizado, llamada a la accion e imagen."
+        },
+        "edit": {
+          "title": "Editar Banner",
+          "description": "Actualiza un banner del inicio, incluyendo su contenido, imagen y estado de publicacion."
+        }
+      }
+    }
+  }
+}

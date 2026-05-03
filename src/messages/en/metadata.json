@@ -1,0 +1,110 @@
+{
+  "site": {
+    "title": "Netmee",
+    "description": "Netmee platform for support, scheduling, speed tests, and service availability."
+  },
+  "pages": {
+    "home": {
+      "title": "Dashboard",
+      "description": "Review banners, network status, support activity, and upcoming events from the main dashboard."
+    },
+    "about": {
+      "title": "About",
+      "description": "Learn about Netmee, its coverage areas, mission, vision, and the values behind the service."
+    },
+    "auth": {
+      "login": {
+        "title": "Sign In",
+        "description": "Access your Netmee account to manage support, settings, and internal tools."
+      },
+      "signup": {
+        "title": "Create Account",
+        "description": "Create your Netmee account to access support, scheduling, and personalized settings."
+      },
+      "forgot_password": {
+        "title": "Forgot Password",
+        "description": "Request a password reset link to recover access to your Netmee account."
+      },
+      "reset_password": {
+        "title": "Reset Password",
+        "description": "Set a new password to restore access to your Netmee account securely."
+      },
+      "two_factor": {
+        "title": "Two-Factor Authentication",
+        "description": "Enter your verification code to complete sign-in and protect your account."
+      }
+    },
+    "support": {
+      "title": "Support",
+      "description": "Open, review, and respond to support conversations from a shared workspace.",
+      "conversation": {
+        "title": "Support Conversation",
+        "description": "Review a support conversation, read its history, and send replies in real time."
+      }
+    },
+    "speed_test": {
+      "title": "Speed Test",
+      "description": "Measure download, upload, ping, and connection quality from a live speed test."
+    },
+    "scheduling": {
+      "title": "Scheduling",
+      "description": "Manage calendar events, assign users, and confirm attendance from one place."
+    },
+    "service_availability": {
+      "title": "Service Availability",
+      "description": "Review the current service status across zones and registered entries.",
+      "zone": {
+        "title": "Service Availability Zones",
+        "description": "Manage the zones used to organize service availability entries."
+      },
+      "entry": {
+        "title": "Service Availability Entries",
+        "description": "Manage service availability entries and keep the published status up to date."
+      }
+    },
+    "settings": {
+      "title": "Settings",
+      "description": "Choose the settings area you want to manage, from profile preferences to account security.",
+      "general": {
+        "title": "General Settings",
+        "description": "Manage your profile, preferences, and notification defaults from one place."
+      },
+      "security": {
+        "title": "Security Settings",
+        "description": "Review account protection, active sessions, password options, and verification settings.",
+        "password": {
+          "title": "Password Settings",
+          "description": "Create or update your password and strengthen access to your account."
+        },
+        "two_factor": {
+          "title": "Two-Factor Settings",
+          "description": "Set up, review, and manage two-factor authentication for your account.",
+          "disable": {
+            "title": "Disable Two-Factor Authentication",
+            "description": "Confirm the steps required to disable two-factor authentication on your account."
+          },
+          "recovery_codes": {
+            "title": "Recovery Codes",
+            "description": "View your recovery codes and keep backup access to your account available."
+          },
+          "refresh_codes": {
+            "title": "Refresh Recovery Codes",
+            "description": "Generate a new set of recovery codes and replace the previous backup codes."
+          }
+        }
+      },
+      "banner": {
+        "title": "Banner Settings",
+        "description": "Manage homepage banners, their content, publication status, and display order.",
+        "new": {
+          "title": "Create Banner",
+          "description": "Create a new homepage banner with localized content, call to action, and image."
+        },
+        "edit": {
+          "title": "Edit Banner",
+          "description": "Update a homepage banner, including its content, image, and publication state."
+        }
+      }
+    }
+  }
+}

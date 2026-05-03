@@ -1,0 +1,48 @@
+{
+  "page": {
+    "title": "Speed Test",
+    "subtitle": "Measurement with Cloudflare",
+    "actions": {
+      "start": "Go",
+      "restart": "Restart"
+    },
+    "metrics": {
+      "download": "Download",
+      "upload": "Upload",
+      "ping": "Ping",
+      "jitter": "Jitter"
+    },
+    "panels": {
+      "quality": "Connection quality",
+      "quality_description": "Practical estimate based on the download speed measured during your current session.",
+      "telemetry": "Live telemetry",
+      "telemetry_description": "Recent performance samples captured while the test is active."
+    },
+    "quality": {
+      "standby": "standby",
+      "limited": "limited",
+      "fair": "fair",
+      "good": "good",
+      "excellent": "excellent"
+    },
+    "telemetry": {
+      "value": "Telemetry"
+    },
+    "measurement": {
+      "title": "Measurement",
+      "node_title": "Cloudflare edge node",
+      "node_description": "The measurement runs on Cloudflare's edge network. Netmee does not keep a local history of results in this experience.",
+      "status": {
+        "ready_start": "Ready to start the measurement",
+        "running": "Measuring performance in real time",
+        "ready_new": "Ready for a new measurement"
+      },
+      "methodology_title": "How this test works",
+      "methodology": {
+        "latency": "Latency uses multiple browser requests to estimate response time and jitter.",
+        "download": "Download is measured with Cloudflare's engine and performance tests over its edge network.",
+        "upload": "Upload is measured against Cloudflare endpoints, and Cloudflare may aggregate the final results to derive network insights."
+      }
+    }
+  }
+}

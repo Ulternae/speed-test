@@ -1,0 +1,48 @@
+{
+  "page": {
+    "title": "Speed Test",
+    "subtitle": "Medicion con Cloudflare",
+    "actions": {
+      "start": "Iniciar",
+      "restart": "Reiniciar"
+    },
+    "metrics": {
+      "download": "Descarga",
+      "upload": "Subida",
+      "ping": "Ping",
+      "jitter": "Jitter"
+    },
+    "panels": {
+      "quality": "Calidad de conexion",
+      "quality_description": "Estimacion practica basada en la velocidad de descarga medida durante tu sesion actual.",
+      "telemetry": "Telemetria en vivo",
+      "telemetry_description": "Muestras recientes de rendimiento capturadas mientras la prueba esta activa."
+    },
+    "quality": {
+      "standby": "en espera",
+      "limited": "limitada",
+      "fair": "aceptable",
+      "good": "buena",
+      "excellent": "excelente"
+    },
+    "telemetry": {
+      "value": "Telemetria"
+    },
+    "measurement": {
+      "title": "Medicion",
+      "node_title": "Nodo edge de Cloudflare",
+      "node_description": "La medicion corre sobre la red edge de Cloudflare. Netmee no guarda un historial local de resultados en esta experiencia.",
+      "status": {
+        "ready_start": "Listo para iniciar la medicion",
+        "running": "Midiendo el rendimiento en tiempo real",
+        "ready_new": "Listo para una nueva medicion"
+      },
+      "methodology_title": "Como funciona esta prueba",
+      "methodology": {
+        "latency": "La latencia usa multiples solicitudes del navegador para estimar el tiempo de respuesta y el jitter.",
+        "download": "La descarga se mide con el motor de Cloudflare y pruebas de rendimiento sobre su red edge.",
+        "upload": "La carga se mide contra endpoints de Cloudflare, y Cloudflare puede agregar los resultados finales para obtener insights de red."
+      }
+    }
+  }
+}
